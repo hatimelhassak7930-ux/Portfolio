@@ -11,13 +11,13 @@
 
 
     "greeting": "Hello",
-    "name": "I am Nahuel Carrizo",
+    "name": "I am Elio Hassak",
     "rol": "Full-stack developer",
 
 
     "im": "who I am",
-    "description": "My name is Esteban Nahuel Carrizo and I am a full stack developer.",
-    "my-description": "I have been working on web designing and web development for 4 years. Constantly updating the technologies I already master, but also looking to learn new technologies to enrich my skills and improve my good practices as a developer.",
+    "description": "My name is Elio Hassak and I am a full stack developer.",
+    "my-description": "Hi, I’m Elio Hasssak. I’m a software engineer who specializes in designing professional, production-grade projects from the ground up. For me, it’s not just about writing code that works — it’s about architecting solutions that are scalable, maintainable, and aligned with business goals. I take pride in translating complex requirements into clean, efficient system designs. Whether it’s building microservices, setting up databases, or defining API contracts, I focus on clarity and long-term impact. So if you need someone who can both architect the big picture and dive into the details, that’s where I thrive.",
     "years": "Age: ",
     "from": "From: ",
     "btn-know-more": "Read more",
@@ -44,12 +44,12 @@
     "contact-info": "Contact me by: ",
 
 
-    "footer-info": "Page created by Nahuel61920",
+    "footer-info": "Page created by Elio61920",
 
 
-    "about-info-1": "Hi, I'm Esteban Nahuel Carrizo, a student at the Technological University of Tucumán; I consider myself a person passionate about programming and web development since in 2020 I had the opportunity to get to know this world of the front-end and I was able to create my first web page only using HTML and CSS from there, I felt a great passion for web development, since you can do amazing things knowing how to use HTML, CSS, JavaScript and to this day I still feel that same passion when I create a web page.",
-    "about-info-2": "I consider myself a self-taught person since I like to be constantly learning day by day, both new technologies and new development methods that help me polish and raise my level of learning.",
-    "about-info-3": "I have experience working as a freelance web designer and developer, which gave me the opportunity to work on many interesting projects, adapting to the client's needs and budget, which allowed me to improve my skills and knowledge; Additionally, I have also had the opportunity to be part of some online and face-to-face courses that helped me enrich my skills and learn a little more about this beautiful world of web development.",
+    "about-info-1": "Hi, my name is Elio Hassak. I am a software engineer from Ukraine and a graduate of National Technical University of Ukraine 'Igor Sikorsky Kyiv Polytechnic Institute', one of the top engineering universities in Eastern Europe.",
+    "about-info-2": "I specialize in building scalable and maintainable software systems, with a strong focus on backend and web development. My technical stack includes JavaScript, TypeScript, Node.js, and Python, and I have experience working with RESTful APIs, databases, and cloud-based solutions.",
+    "about-info-3": "I’m passionate about writing clean, efficient code and solving real-world problems through technology. I continuously improve my skills by exploring new frameworks and best practices, and I enjoy working in collaborative environments where I can contribute to meaningful projects.",
     "btn-cv": "Download CV",
     "about-skills-1": "More than a year of professional experience in this language, allows me to perform without problems in the industry.",
     "about-skills-2": "More than a year of work experience in this language, I use it daily to develop web designs and interfaces.",

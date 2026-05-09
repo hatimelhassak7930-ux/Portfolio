@@ -86,11 +86,6 @@ const Project = () => {
             </a>
           </div>
           <div className="projects__item">
-            <a onClick={() => cambiarEstadoModal16(!estadoModal16)}>
-              <img src={proyectsImg(`./proyecto-16.jpg`)} className="projects__img" />
-            </a>
-          </div>
-          <div className="projects__item">
             <a onClick={() => cambiarEstadoModal13(!estadoModal13)}>
               <img src={proyectsImg(`./proyecto-13.jpg`)} alt="" className="projects__img" />
             </a>
@@ -164,7 +159,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/TatoFood/" target="_blank">https://tato-food.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/TatoFood/" target="_blank">https://tato-food.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -206,7 +201,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/Justice" target="_blank">https://justice.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/Justice" target="_blank">https://justice.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -249,49 +244,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/Magical-Effect/" target="_blank">https://magicaleffect.com</a>
-              </div>
-              <div className="eins-modal-text-3">
-                <span>
-                  <FormattedMessage
-                    id='projects-tec'
-                    defaultMessage='Used technology:'
-                  />
-                </span>
-                <div className="eins-modal-tec">
-                  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="" />
-                  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="" />
-                  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" alt="" />
-                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain-wordmark.svg" alt="" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </Modal>
-
-      <Modal
-        estado={estadoModal16}
-        cambiarEstado={cambiarEstadoModal16}
-      >
-        <div className="content-modal">
-          <div className="pw-content">
-            <div className="eins-modal-preview"><img src={proyectsImg(`./proyecto-16-com.png`)} alt="" /></div>
-            <div className="eins-modal-text">
-              <p>
-                <FormattedMessage
-                  id='projects-info-16-p1'
-                  defaultMessage='Crystal Heart Store, is an online clothing store.'
-                />
-              </p>
-              <p>
-                <FormattedMessage
-                  id='projects-info-16-p2'
-                  defaultMessage='Designed so that the customer can search for products in a very fast and easy way, can calculate the shipment and pay online.'
-                />
-              </p>
-              <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://crystalheart.empretienda.com.ar/" target="_blank">https://crystalheart.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/Magical-Effect/" target="_blank">https://magicaleffect.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -333,7 +286,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/InspiredGamer" target="_blank">https://inspired-gamer.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/InspiredGamer" target="_blank">https://inspired-gamer.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -375,7 +328,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/EveryRunning" target="_blank">https://every-running.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/EveryRunning" target="_blank">https://every-running.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -417,7 +370,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/PlusAnime" target="_blank">https://plusanime.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/PlusAnime" target="_blank">https://plusanime.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -458,7 +411,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/ElegantHand/" target="_blank">https://elegant-hand.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/ElegantHand/" target="_blank">https://elegant-hand.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -499,7 +452,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/vida-en-papel" target="_blank">https://vida-en-papel.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/vida-en-papel" target="_blank">https://vida-en-papel.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -540,7 +493,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/shop-tec" target="_blank">https://shop-tec.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/shop-tec" target="_blank">https://shop-tec.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -582,7 +535,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/Power-Engine" target="_blank">https://power-engine.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/Power-Engine" target="_blank">https://power-engine.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -623,7 +576,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/Spider-Man" target="_blank">https://spider-man-fans-page.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/Spider-Man" target="_blank">https://spider-man-fans-page.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -665,7 +618,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/PremierFood" target="_blank">https://premierfood.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/PremierFood" target="_blank">https://premierfood.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>
@@ -708,7 +661,7 @@ const Project = () => {
                 />
               </p>
               <div className="eins-modal-text-2">
-                <span>Link:</span> <a href="https://nahuel61920.github.io/Blog-Coffe" target="_blank">https://ProgramCoffe.com</a>
+                <span>Link:</span> <a href="https://elio61920.github.io/Blog-Coffe" target="_blank">https://ProgramCoffe.com</a>
               </div>
               <div className="eins-modal-text-3">
                 <span>

@@ -1,7 +1,7 @@
 import React from 'react';
 import '../../pages/Contact/ContactPage.css'
-/* TypedJs */
-import Typical from 'react-typical';
+/* Typed animation */
+import { TypeAnimation } from 'react-type-animation';
 
 /* Multi idioma */
 import { FormattedMessage } from 'react-intl';
@@ -21,11 +21,11 @@ const Contact = () => (
                 id='contact-info'
                 defaultMessage='Contact me by: '
             />
-            <Typical
+            <TypeAnimation
                 className="site-contacto"
-                loop={Infinity}
                 wrapper="b"
-                steps={[
+                repeat={Infinity}
+                sequence={[
                     'Gmail', 1500,
                     'WhatsApp', 1500,
                     'Instragram', 1500,
@@ -38,7 +38,7 @@ const Contact = () => (
         </h3>
 
         <div className="icons">
-            <a href="mailto:estebancarrizo619@gmail.com" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
+            <a href="mailto:hatimelhassak7930@gmail.com" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
                 <div className="layer">
                     <span></span>
                     <span></span>
@@ -62,7 +62,7 @@ const Contact = () => (
                     Whatsapp
                 </div>
             </a>
-            <a href="https://www.instagram.com/nahuelcarrizolc/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
+            <a href="https://www.instagram.com/eliocarrizolc/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
                 <div className="layer">
                     <span></span>
                     <span></span>
@@ -86,7 +86,7 @@ const Contact = () => (
                     telegram
                 </div>
             </a>
-            <a href="https://www.linkedin.com/in/esteban-nahuel-carrizo-69715422b/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
+            <a href="https://www.linkedin.com/in/esteban-elio-carrizo-69715422b/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
                 <div className="layer">
                     <span></span>
                     <span></span>
@@ -98,7 +98,7 @@ const Contact = () => (
                     Linkedin
                 </div>
             </a>
-            <a href="https://github.com/Nahuel61920/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
+            <a href="https://github.com/Elio61920/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
                 <div className="layer">
                     <span></span>
                     <span></span>

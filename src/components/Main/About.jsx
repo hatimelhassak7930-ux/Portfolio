@@ -27,13 +27,13 @@ const About = () => (
                 <h4>
                     <FormattedMessage
                         id='description'
-                        defaultMessage='My name is Esteban Nahuel Carrizo and I am a full stack developer.'
+                        defaultMessage='My name is Elio Hassak and I am a full stack developer.'
                     />
                 </h4>
                 <p>
                     <FormattedMessage
                         id='my-description'
-                        defaultMessage='I have been working on web designing and web development for 4 years. Constantly updating the technologies I already master, but also looking to learn new technologies to enrich my skills and improve my good practices as a developer.'
+                        defaultMessage="Hi, I'm Elio Hassak. I'm a software engineer who specializes in designing professional, production-grade projects from the ground up. For me, it's not just about writing code that works — it's about architecting solutions that are scalable, maintainable, and aligned with business goals. I take pride in translating complex requirements into clean, efficient system designs. Whether it's building microservices, setting up databases, or defining API contracts, I focus on clarity and long-term impact. So if you need someone who can both architect the big picture and dive into the details, that's where I thrive."
                     />
                 </p>
                 <ul>
@@ -53,11 +53,11 @@ const About = () => (
                             <span>
                                 Hobbies:{" "}
                             </span>
-                                Chess, Football and Programming
+                                Volleyball and Programming
                         </p>
                     </li>
                     <li>
-                        <p><span>Email:</span> estebancarrizo619@gmail.com</p>
+                        <p><span>Email:</span> hatimelhassak7930@gmail.com</p>
                     </li>
                     <li>
                         <p>
@@ -67,7 +67,7 @@ const About = () => (
                                     defaultMessage='From:'
                                 />
                             </span>
-                            Tucumán, Argentina
+                            Kharkiv, Ukraine
                         </p>
                     </li>
                 </ul>

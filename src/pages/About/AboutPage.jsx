@@ -12,7 +12,7 @@ import cv from '../../cv/cv.pdf';
 import { FormattedMessage } from 'react-intl';
 
 /* Img */
-import imgabout from '../../img/home.jpg';
+import imgabout from '../../img/home.png';
 
 const About = () => {
 
@@ -42,7 +42,7 @@ const About = () => {
             <div className="sobre-mi-img-container">
               <img src={imgabout} alt="" className="sobre-mi-img" />
               
-              <a href={cv} target="_blank" rel="noopener noreferrer" download="cv.pdf" className="btn-codigo cv buttonDownload">
+              <a href={cv} target="_blank" rel="noopener noreferrer" download="cv.pdf" style={{backgroundColor: 'white'}} className="btn-codigo cv buttonDownload">
                   <FormattedMessage
                       id='btn-cv'
                       defaultMessage='Download CV'
@@ -53,7 +53,11 @@ const About = () => {
               <p>
                 <FormattedMessage
                   id='about-info-1'
-                  defaultMessage="Hi, I'm Esteban Nahuel Carrizo, a student at the Technological University of Tucumán; I consider myself a person passionate about programming and web development since in 2020 I had the opportunity to get to know this world of the front-end and I was able to create my first web page only using HTML and CSS from there, I felt a great passion for web development, since you can do amazing things knowing how to use HTML, CSS, JavaScript and to this day I still feel that same passion when I create a web page."
+                  defaultMessage="Hi, my name is Elio Hassak. I am a software engineer from Ukraine and a graduate of National Technical University of Ukraine 'Igor Sikorsky Kyiv Polytechnic Institute', one of the top engineering universities in Eastern Europe.
+
+I specialize in building scalable and maintainable software systems, with a strong focus on backend and web development. My technical stack includes JavaScript, TypeScript, Node.js, and Python, and I have experience working with RESTful APIs, databases, and cloud-based solutions.
+
+I’m passionate about writing clean, efficient code and solving real-world problems through technology. I continuously improve my skills by exploring new frameworks and best practices, and I enjoy working in collaborative environments where I can contribute to meaningful projects."
                 />
               </p>
 
